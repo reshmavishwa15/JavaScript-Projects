@@ -6,7 +6,16 @@
     <title>Document</title>
 </head>
 <body>
-    <button ondblclick="window.alert('The double-click event worked!')">Double-click me</button>
-    <script src="JS/main.js"></script>
+    <body>
+<button onclick="My_First_Function()">Click me!</button>
+<p id="Green_Text"></p>
+<script>
+function My_First_Function() {
+var str = "This text is green";
+var result = str.fontcolor("green");
+document.getElementById("Green_Text").innerHTML = result;
+}
+</script>
+</body>
 </body>
 </html>
